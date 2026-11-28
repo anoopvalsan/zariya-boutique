@@ -77,3 +77,14 @@ footer .footer-brand .wordmark{flex-shrink:0;text-align:center}
 .footer-menu-flourish{display:block;width:78px;color:#f2cad9;margin-bottom:8px}
 .footer-menu-flourish svg{width:100%;height:30px;display:block}
 @media(max-width:700px){footer .footer-main>.footer-brand{gap:4px}.footer-drawing{width:22px}.footer-menu-flourish{width:65px;margin-bottom:5px}}
+/* Keep branding independent of the footer link typography. */
+footer .footer-main{grid-template-columns:1.2fr 1fr 1fr 1.1fr;gap:36px;align-items:start}
+footer .footer-brand .wordmark{font-family:var(--serif);font-size:3.6rem;font-weight:500;line-height:.9;letter-spacing:-.065em;display:block;padding:0;white-space:nowrap}
+footer .footer-brand .wordmark span{font-family:var(--sans);font-size:.65rem;font-weight:400;line-height:1.6;letter-spacing:.11em;margin-top:12px;white-space:nowrap}
+footer .footer-main>.footer-brand{gap:7px;min-width:0;align-items:center;padding-top:8px}
+footer .footer-main>p{margin:18px 0 0;font-size:.9rem}
+footer .footer-menu{min-width:0;gap:12px}
+header nav a{border-radius:50px}
+header.is-stuck nav a{border-radius:20px}
+@media(max-width:1050px){footer .footer-main{grid-template-columns:1.2fr 1fr;gap:36px 50px}footer .footer-brand .wordmark{font-size:3.5rem}}
+@media(max-width:700px){footer .footer-main{grid-template-columns:1fr 1fr;gap:25px 22px}footer .footer-main>.footer-brand{grid-column:1/-1;justify-self:center;gap:10px;padding-top:0}footer .footer-brand .wordmark{font-size:3.6rem}footer .footer-brand .wordmark span{font-size:.62rem}footer .footer-drawing{width:32px}footer .footer-main>p{grid-column:1/-1;text-align:center;margin:0 0 8px;font-size:.88rem}footer .footer-menu{gap:13px}footer .footer-menu-flourish{margin-bottom:5px}footer .footer-main{padding-bottom:36px}}
