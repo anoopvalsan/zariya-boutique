@@ -24,3 +24,9 @@ GitHub Pages: deploy the root of the `main` branch. The CNAME file configures `b
 Images are AI-generated campaign illustrations, not a verified product catalogue. Pricing and contact details have intentionally not been invented. Add real contact details when available.
 
 Built-in imagegen was used for assets/hero.png and assets/collections.png. Prompts: a South Asian mother and daughter in coordinated dusty rose occasionwear in a pink heritage courtyard; and a six-panel Indian fashion campaign showing sage salwar, burgundy anarkali, rose saree, pink frock, green girls’ lehenga and lilac gown. No text or watermarks.
+
+## Campaign revision
+
+The hero uses a panoramic Kerala courtyard campaign. Six separate 1024 × 1536 portraits replace the contact sheet, rendered with `object-fit: contain` so photographs retain natural proportions. Floral SVG dividers reflect the supplied reference.
+
+New imagery was generated with built-in imagegen: `assets/hero-v2.png` (mother in teal anarkali and daughter in yellow pattu pavada in a modern Kerala courtyard), and `assets/look-0.png` through `assets/look-5.png` (ivory kasavu kurta/palazzo, peacock teal anarkali, coral saree, yellow frock, magenta pattu pavada and powder blue dress). Each prompt requested full-length realistic proportions, natural daylight, no text and no watermark. Original generation prompts and asset names are documented here for reproducibility.
